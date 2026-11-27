@@ -42,6 +42,31 @@ The project is structured inside the `experiments/` directory.
 **Files:**
 - `experiments/experiment_6_procedures_triggers_and_tests.sql`: Procedure, trigger, and test queries.
 
+### Experiment 7: Normalization (UNF to 3NF & BCNF)
+**Description:** Step-by-step normalization of a denormalized Sales table from UNF to 1NF, 2NF, 3NF, and BCNF, with SQL verification of functional dependencies, lossless join, and dependency preservation.
+**Files:**
+- `experiments/code_ex7.sql`: Normalization schema, transformations, and verification queries.
+- `experiments/output_ex7.md`: Captured execution output.
+
+### Experiment 8: Transactions, Savepoints & Concurrency Anomalies
+**Description:** Banking-style transactions using `BEGIN`, `COMMIT`, `ROLLBACK`, and `SAVEPOINT` with partial failure simulation, plus a two-session concurrency demonstration of isolation levels and anomalies (Dirty Read, Non-Repeatable Read, Phantom Read, Write Skew).
+**Files:**
+- `experiments/code_ex8.sql`: Banking schema and transaction/savepoint scripts.
+- `experiments/code_ex8_concurrency.py`: Two-session concurrency anomaly runner.
+- `experiments/output_ex8.md`: Captured execution output.
+
+### Experiment 9: Indexing & Execution Plan Benchmarking
+**Description:** Railway Booking table with 20,000 records benchmarking single-column and composite indexes using `EXPLAIN ANALYZE`.
+**Files:**
+- `experiments/code_ex9.sql`: Schema, data generation, index creation, and `EXPLAIN ANALYZE` queries.
+- `experiments/output_ex9.md`: Captured execution plans and timing comparisons.
+
+### Experiment 10: Query Optimization on Large Dataset
+**Description:** Optimization of five slow queries on a 50,000-row orders dataset (with 5,000 customers) using targeted indexing and query rewriting, benchmarked with `EXPLAIN ANALYZE`.
+**Files:**
+- `experiments/code_ex10.sql`: Dataset generation, slow vs. optimized queries, and `EXPLAIN ANALYZE` benchmarks.
+- `experiments/output_ex10.md`: Captured execution plans and timing comparisons.
+
 ## How to Execute the SQL Files in MySQL
 
 To execute these files in your MySQL environment:

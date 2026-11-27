@@ -34,6 +34,10 @@ Alternatively, open each file in MySQL Workbench and execute them in the same se
 | `experiment_4_joins_and_subqueries.sql` | Inner/left/self/three-way joins, correlated subquery, `EXISTS`, MySQL-compatible `INTERSECT`/`EXCEPT` simulations, and comparable `EXPLAIN` plans. |
 | `experiment_5_views_and_recursive_cte.sql` | Department salary and reporting-hierarchy views, read-only aggregate view explanation, a tested updatable single-table view, and recursive reporting chains. |
 | `experiment_6_procedures_triggers_and_tests.sql` | Transactional employee transfers, validation with `SIGNAL`, salary checks, transfer audit log, and expected-error edge-case tests. |
+| `code_ex7.sql` / `output_ex7.md` | Normalization from UNF to 1NF, 2NF, 3NF, and BCNF with SQL lossless-join and dependency-preservation checks (PostgreSQL). |
+| `code_ex8.sql`, `code_ex8_concurrency.py` / `output_ex8.md` | Banking transactions (`BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`), partial failures, and two-session isolation/concurrency anomalies (PostgreSQL). |
+| `code_ex9.sql` / `output_ex9.md` | 20,000-row Railway Booking table with single & composite index `EXPLAIN ANALYZE` benchmarks (PostgreSQL). |
+| `code_ex10.sql` / `output_ex10.md` | 50,000-row dataset optimizing 5 slow queries via indexing & query rewriting with `EXPLAIN ANALYZE` comparisons (PostgreSQL). |
 
 ## Expected validation result
 
